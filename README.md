@@ -25,8 +25,7 @@ This repository contains a collection of laboratory assignments for the **ARTI45
 | **[Lab&nbsp;10](NLP-labs/Lab10/)** | Introduction to Machine Translation | Encoder-Decoder LSTM, Seq2Seq, Tokenization, Padding Strategies | `tensorflow`, `kagglehub` | Completed |
 | **[Lab&nbsp;11](NLP-labs/Lab11/)** | Attention Mechanism | Encoder-Decoder with Attention, PyTorch RNNs, Attention Weights Visualization | `PyTorch`, `Matplotlib` | Completed |
 | **[Lab&nbsp;12](NLP-labs/Lab12/)** | Transformers | Transformer Architecture, Self-Attention, BERT, Hidden Layers & Attention Heads | `transformers`, `torch` | Completed |
-| **Lab 13** | *To be updated* | - | - | Pending |
+| **[Lab 13](NLP-Labs/Lab13/)** | Information Retrieval for RAG | Sparse Retrieval, TF-IDF, Cosine Similarity, Top-k Document Retrieval | `scikit-learn` | Completed |
 
-*(More labs will be added as the course progresses...)*
 
 **Maria Mohammed Al-Sadiq   7FA1**
